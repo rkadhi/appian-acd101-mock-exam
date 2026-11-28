@@ -53,3 +53,6 @@ Appian's Candidate Agreement prohibits copying or reproducing protected exam que
 ## Disclaimer
 
 This is an independent educational practice project. Appian is a trademark of Appian Corporation. This project is not affiliated with, sponsored by, or endorsed by Appian Corporation.
+
+
+Last reviewed for this revision: 2026-11-28.
