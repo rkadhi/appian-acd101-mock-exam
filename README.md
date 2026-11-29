@@ -1,12 +1,12 @@
 # Appian ACD101 Associate Developer — Mock Exam
 
-A browser-based, independent 60-question practice assessment with a 60-minute timer.
+A browser-based, independent 80-question practice bank with randomized 60-question, 60-minute practice sessions.
 
 ## Alignment approach
 
 This practice bank is designed around the published ACD101 topic areas and the *style* of publicly visible sample questions and candidate reports. It is not an official Appian mock, not a collection of past papers, and not copied from protected exam content.
 
-The question bank now emphasizes:
+The 80-question bank emphasizes:
 - Applied scenario decisions about which Appian object, configuration, or capability fits a requirement
 - Multiple-select questions ("Choose two" / "Select all that apply")
 - Matching questions for process nodes, gateways, and design objects
@@ -23,6 +23,23 @@ The question bank now emphasizes:
 - Score summary, topic breakdown, and explanations after submission
 - Responsive desktop/mobile layout
 - Runs in the browser; no account or backend required
+
+## Free source review (checked 2026-11-29)
+
+The current question bank uses original questions informed by free, publicly visible practice material and Appian documentation. It does not reproduce paid question banks, leaked exam dumps, memorized live questions, or protected Appian exam content.
+
+| Public source | Free material / advertised size | Site-reported update date | How used |
+|---|---:|---|---|
+| [Exam4Success](https://www.exam4success.com/appian/acd101-exam-questions) | 21 free original practice questions | 2026-11-14 | Free practice style and topic coverage |
+| [AppianVerse](https://appianverse.com/practice-exam/ACD101) | Free trial; larger contributor-written pool | No exact date displayed; crawled within last month | Original practice format and topic coverage |
+| [GeekCert](https://www.geekcert.com/acd101.html) | 17-question public preview; 111 advertised overall | 2026-11-17 | Metadata and public format review only; dump bank not used |
+| [FreeCram](https://www.freecram.com/Appian-certification/ACD101-exam-dumps.html) | 126 advertised | 2026-11-04 | Metadata only; full bank not used |
+| [Exam-Labs](https://www.exam-labs.com/dumps/ACD101) | 121 advertised | 2026-11-03 | Metadata only; paid dump content not used |
+| [TheExamsLab](https://www.theexamslab.com/online/ACD101-practice-test) | 1,124 advertised | 2026-08-26 | Metadata and small public preview review; paid full bank not used |
+| [ITExams](https://www.itexams.com/info/ACD101) | 121 advertised | 2026-08-28 | Public question formats only; no question text copied |
+| [Appian 26.10 documentation](https://docs.appian.com/suite/help/26.10/) | Official product documentation | Version 26.10 documentation | Technical cross-check where applicable |
+
+All third-party update dates and question counts are site-reported, not independently verified. Public dump-site claims are not proof that material reflects the live exam.
 
 ## Source and accuracy notes
 
@@ -55,4 +72,4 @@ Appian's Candidate Agreement prohibits copying or reproducing protected exam que
 This is an independent educational practice project. Appian is a trademark of Appian Corporation. This project is not affiliated with, sponsored by, or endorsed by Appian Corporation.
 
 
-Last reviewed for this revision: 2026-11-28. The question bank includes applied platform, data persistence, process, interface, records, and expression tasks.
+Last reviewed for this revision: 2026-11-29. The bank contains 80 original questions; each practice session uses the 60-minute timer. It includes applied platform, data persistence, process, interface, records, and expression tasks.
